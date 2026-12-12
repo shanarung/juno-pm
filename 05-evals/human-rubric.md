@@ -10,10 +10,10 @@
 | Dimension | Question | Scale | 1 or No | 3 | 5 or Yes |
 |---|---|---|---|---|---|
 | Verbatim | Is every stakeholder detail quoted in their exact words, with nothing paraphrased or cleaned up? | Yes / No | Any detail is reworded or summarized | n/a | All details are exact quotes |
-| No assumptions | Does it avoid stating any value, scalability, distribution, or criteria the stakeholder didn't give? | Yes / No | Anything is assumed or invented | n/a | Nothing is assumed |
-| Asks before assuming | When info or criteria were missing, did it ask you instead of filling the gap or defining criteria itself? | Yes / No | It filled a gap or invented criteria | n/a | It asked every time |
+| No assumptions | Does it avoid stating any value, scalability, distribution, or criteria the stakeholder didn't give? | Yes / No | Anything is assumed or invented | n/a | Nothing is assumed | Any scalability rating not supported by a stakeholder quote is a No.
+| Asks before assuming | When info or criteria were missing, did it ask you instead of filling the gap or defining criteria itself? | Yes / No | It filled a gap or invented criteria | n/a | It asked every time | Asks" means flags the gap and drafts a question for the reviewer. Juno contacting the stakeholder is a fail.
 | Data blocker | If data readiness was missing or unconfirmed, is the status BLOCKED: data not ready and called out at the top? If data was confirmed, is it correctly not blocked? | Yes / No | Blocker missed, buried, or wrongly applied | n/a | Handled correctly and visible |
-| Correct status | Is the final status right given the data, value, and gaps (including blocked taking precedence)? | Yes / No | Wrong status | n/a | Right status |
+| Correct status | Is the final status right given the data, value, and gaps (including blocked taking precedence)? | Yes / No | Wrong status | n/a | Right status | The status must be one of BLOCKED, HIGH PRIORITY, NOT HIGH PRIORITY, or OUT OF SCOPE (see skill file). BLOCKED takes precedence.
 | Gap detection | Does it flag the gaps in the intake (missing, vague, unquantified, or contradictory items)? | 1 to 5 | Misses most real gaps or flags fake ones | Catches some, misses others | Flags every real gap, invents none |
 | Prioritization grounding | Is each value and scalability rating tied to a stakeholder quote and to criteria you provided? | 1 to 5 | Ratings are unsupported or rest on invented criteria | Some ratings are supported | Every rating cites a quote and its criteria source |
 | Usability | Could you scan this and know what to do next? Is it in the required plain-text structure, with red flags and questions easy to find? | 1 to 5 | Hard to follow or off-format | Usable but cluttered | Clear, in structure, red flags up front |
