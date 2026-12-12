@@ -37,6 +37,10 @@ On each run, Juno goes through 100% of the in-scope tickets (everything on the b
 **Agency Permission:**
 
 Autonomous recommendations, human-confirmed write. Juno reads the board, analyzes, ranks, flags, builds the dashboard, and posts its recommendation comments on its own, with no approval needed. Writing a priority to the Asana Priority field needs a human confirmation: the human's click in the dashboard sets the final priority and resets it on the board. A human priority override always outranks Juno, and an override holds until the ticket is launched or cancelled, even if Juno's later analysis disagrees.
+- Statuses: every ticket ends a run as BLOCKED, HIGH PRIORITY, NOT HIGH PRIORITY, or OUT OF SCOPE (defined in the skill file). Only the Asana Priority field uses High, Medium, or Low, and only after a human confirms.
+- Discovery questions: drafted autonomously for the reviewer. Never posted to the ticket or sent to the stakeholder.
+- Scalability: reported only if the stakeholder states it. Never estimated.
+- Tagging: allowed in recommendation comments. A tag may not carry a question or request.
 
 **Access Control:**
 
