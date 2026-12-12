@@ -39,8 +39,9 @@ Data source named, but no value was quantified in dollars or hours. Scalability 
 
 3 tickets
 
-## Ask every stakeholder
+## Suggested discovery questions
 
+Juno drafts these. A human decides whether and how to send them.
 Value is hard to set a minimum for, so any stated dollar or hour figure counts and the ranking within a tier follows the size of that figure. These questions help turn vague value into numbers and confirm readiness. They are suggestions, not stakeholder statements.
 
 - What does this cost you or the team today, in hours per week or dollars per month, and how did you work that out?
